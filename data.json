@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Lenovo",
+    "price": 700,
+    "description": "Laptop i fuqishëm për punë dhe shkollë"
+  },
+  {
+    "id": 2,
+    "name": "Mouse Logitech",
+    "price": 25,
+    "description": "Mouse wireless shumë i saktë"
+  },
+  {
+    "id": 3,
+    "name": "Keyboard Microsoft",
+    "price": 45,
+    "description": "Keyboard ergonomik për përdorim të gjatë"
+  },
+  {
+    "id": 4,
+    "name": "Monitor Dell",
+    "price": 150,
+    "description": "Monitor me rezolucion të lartë për dizajn grafik"
+  },
+  {
+    "id": 5,
+    "name": "Printer HP",
+    "price": 120,
+    "description": "Printer me cilësi të lartë për shtëpi dhe zyrë"
+  },
+  {
+    "id": 6,
+    "name": "Webcam Logitech",
+    "price": 80,
+    "description": "Webcam HD për video thirrje dhe transmetim"
+  },
+  {
+    "id": 7,
+    "name": "Headphones Sony",
+    "price": 100,
+    "description": "Headphones me zhurmë të reduktuar për dëgjim të qetë"
+  },
+  {
+    "id": 8,
+    "name": "External Hard Drive Seagate",
+    "price": 90,
+    "description": "Hard drive i jashtëm për ruajtje ekstra të dhënash"
+  },
+  {
+    "id": 9,
+    "name": "Tablet Samsung",
+    "price": 300,
+    "description": "Tablet i lehtë dhe portativ për argëtim dhe punë"
+  },
+  {
+    "id": 10,
+    "name": "Smartphone Apple",
+    "price": 999,
+    "description": "Smartphone me performancë të lartë dhe kamera të avancuara"
+  },
+  {
+    "id": 11,
+    "name": "laptop lenovo 5",
+    "price": 350,
+    "description": "ka procesor mir dhe  32 gb ram"
+  }
+]
